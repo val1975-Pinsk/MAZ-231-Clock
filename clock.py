@@ -101,7 +101,7 @@ class Clock():
 
         self.setting_target = None
 
-    def second_tick(self, timer):
+    def secund_tick(self, timer):
         self.points._state = not self.points._state
         if self.mode & 2 and self.setting_target != None :
             if not self.points._state:
